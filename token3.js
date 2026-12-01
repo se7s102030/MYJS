@@ -3,7 +3,7 @@
   const redirectUri = "https://login.live.com/oauth20_desktop.srf";
   const scope = "service::prod.rewardsplatform.microsoft.com::MBI_SSL offline_access";
   const tokenUrl = "https://login.microsoftonline.com/consumers/oauth2/v2.0/token";
-  const proxy = "https://corsproxy.io/?key=4ec06507&url="; // ⚠️ Public proxy (use your own for safety)
+  const proxy = "https://casper-cors.casper4new.workers.dev/?url="; // ⚠️ Public proxy (use your own for safety)
 	
   // === Helpers ===
   const saveTokens = (data) => {
