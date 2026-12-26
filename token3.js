@@ -203,7 +203,7 @@
     console.log("🎟️ Access Token:", token); 
 	if (!window.location.href.includes("bing.com")) {
 		prompt("Copy",localStorage.msTokens);
-		window.open('https://bing.com');
+		//window.open('https://bing.com');
 	}
     //alert("✅ Access token ready! Auto-refresh enabled. Buttons added."); 
     startAutoRefresh();
